@@ -1,0 +1,48 @@
+# --- Identity ---
+id: "2b9a3d32-a352-46ab-9241-96b256ca4237"
+name: "gmail-mcp"
+display_name: "Gmail MCP"
+description: "Gmail MCP server for reading, searching, labelling, and drafting email"
+version: "1.0.0"
+engine: ">=0.1.0"
+author:
+  name: "skrptiq"
+  url: "https://hub.skrptiq.ai"
+licence: "MIT"
+repository: "https://github.com/skrpts/hub-shared-gmail-mcp"
+category: "shared"
+tags:
+  - "shared"
+  - "service"
+dependencies: []
+
+requires:
+  permissions:
+    - "network:googleapis.com"
+    - "network:console.cloud.google.com"
+  data_handling:
+    - "pii"
+
+contents:
+  skills: 0
+  prompts: 0
+  workflows: 0
+  services: 1
+  sources: 0
+  documents: 0
+  assets: 0
+  total: 1
+
+security:
+  status: "pass"
+  scanned_at: "2026-07-14T11:25:12.148Z"
+  scanner_version: "3.3.0"
+  syntactic: "pass"
+  structural: "pass"
+  detected:
+    services: []
+    permissions: ["network:console.cloud.google.com"]
+    data_handling: ["pii"]
+  undeclared: []
+  warnings: []
+  report_url: "https://hub.skrptiq.ai/skrpts/gmail-mcp/security"
